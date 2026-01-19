@@ -1,0 +1,6 @@
+public class B{
+ public static void main(String[] args)}
+   String str="Java programin language";
+    System.out.println("String in uppercase :"+str.toUpperCase())
+  }
+}
